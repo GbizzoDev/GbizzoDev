@@ -19,7 +19,7 @@ I enjoy building practical digital solutions, exploring modern web technologies,
 ## 🛠️ Technologies & Tools
 
 - **Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS
-- **Backend:** Node.js
+- **Backend:** Node.js, PHP, C++, Python
 - **Databases:** MySQL, PostgreSQL, MongoDB, Supabase
 - **Tools:** Git, GitHub
 - **Other Interests:** IoT, ESP32, Arduino, Embedded Systems
